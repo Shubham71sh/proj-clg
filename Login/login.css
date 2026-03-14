@@ -1,0 +1,413 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'poppins';
+}
+
+body{
+    /* font-family: 'poppins','sans-serif'; */
+    /* line-height: 1.5; */
+    color: #111;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/*     navbar */
+
+.navbar{
+    background-color: rgb(234, 227, 227);
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1300px;
+    height: 55px;
+    padding: 10px 25px;
+}
+.logo{
+    font-size: 25px;
+    font-weight: bold;
+    color: #101622;
+    margin-left: 25px;
+    padding-top: 7px;
+}
+
+.btn {
+    display: flex;
+    gap: 20px;
+    margin-right: 20px;
+}
+
+.btn p {
+    text-align: center;
+    padding-top: 8px;
+}
+
+
+#btn-1 {
+    background-color:#eef2ff;
+    color: #2563eb;
+    padding: 5px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+#btn-1:hover {
+    background-color: #d3d4d7;
+}
+
+
+/*       Main section */
+
+.main-section {
+    display: flex;
+    background: cornflowerblue;
+    width: 900px;
+    height: 500px;
+    margin-top: 50px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px  rgba(0,0,0,0.25);
+    overflow:hidden;
+}
+.left {
+    width: 50%;
+    height: 100%;
+    background-color: #0f5af0;
+    padding-left: 25px;
+}
+#left-h1 {
+    font-weight: bold;
+    font-size: 18px;
+    padding-top: 30px;
+    line-height: 1.1;
+    color: #f5f6f8;
+    letter-spacing:-0.5px;
+}
+#left-p {
+    line-height: 1.7;
+    padding-top: 20px;
+    color: #f5f6f8;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+#left-img {
+    border:2px solid white;
+    border-radius: 12px;
+    width:400px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+#left-img img{
+    width:100%;
+    display:block;
+}
+
+/*           right   */
+
+.right {
+    width: 50%;
+    height: 100%;
+    background-color: #fff;
+    padding-left: 25px;
+}
+
+#right-h1 {
+    font-weight: bold;
+    font-size: 30px;
+    padding-top: 25px;
+    line-height: 1.2;
+    color: #000;
+    letter-spacing:-0.5px;
+}
+#right-p {
+    line-height: 1.5;
+    padding-top: 5px;
+    color: #101622;
+    font-size: 1.2rem;
+    padding-bottom: 10px;
+}
+
+
+/*         form  */
+label{
+font-size:14px;
+font-weight:600;
+}
+
+.input-box{
+display:flex;
+align-items:center;
+border:1px solid #d1d5db;
+border-radius:8px;
+padding:10px;
+margin-top:5px;
+margin-bottom:10px;
+margin-right: 40px;
+}
+
+.input-box input{
+border:none;
+outline:none;
+width:90%;
+font-size:14px;
+}
+
+.password-row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.password-row a{
+font-size:14px;
+text-decoration:none;
+color:#2563eb;
+margin-right: 40px;
+}
+
+.remember{
+display:flex;
+align-items:center;
+gap:8px;
+margin-bottom:20px;
+font-size:14px;
+}
+
+.login-btn{
+width:90%;
+padding:8px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.login-btn:hover{
+background:#1d4ed8;
+}
+
+.divider{
+display:flex;
+align-items:center;
+gap:5px;
+margin: 15px 0;;
+font-size: 14px;
+}
+
+.divider::before,
+.divider::after{
+content:"";
+flex:1;
+height:1px;
+background:#d1d5db;
+}
+
+.divider::after{
+margin-right:40px;
+}
+
+
+
+.social{
+display:flex;
+}
+
+.social{
+display:flex;
+gap:20px;
+}
+
+.social button{
+flex:1;
+padding:10px;
+border:1px solid #d1d5db;
+background:white;
+border-radius:8px;
+cursor:pointer;
+
+/* alignment */
+display:flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+}
+
+.apple{
+margin-right:40px;
+}
+
+.social button img{
+width:18px;
+height:18px;
+}
+.social button:hover{
+background:#f9fafb;
+border-color:#cbd5e1;
+}
+
+
+.signup{
+text-align:center;
+margin-top:20px;
+font-size:14px;
+}
+
+.signup a{
+color:#2563eb;
+text-decoration:none;
+font-weight:600;
+}
+
+/* foot */
+footer{
+    height: 50px;
+    margin-top: 20px;
+    text-align: center;
+    gap: 20px;
+    font-size:14px;
+    color:#6b7280;
+
+}
+
+footer a{
+    text-decoration: none;
+    color:#6b7280;
+}
+
+footer a:hover{
+    color: #0f5af0;
+}
+
+.footer-links{
+display:flex;
+gap:20px;
+margin-top:5px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+
+/* responsive */
+
+
+@media(max-width:900px){
+
+/* make main layout vertical */
+.main-section{
+flex-direction:column;
+width:95%;
+height:auto;
+}
+
+/* hide left blue section on phone */
+.left{
+display:none;
+}
+.btn p{
+    display: none;
+}
+
+/* login section full width */
+.right{
+width:100%;
+padding:20px;
+}
+
+/* inputs full width */
+.input-box{
+margin-right:0;
+}
+
+.login-btn{
+width:100%;
+}
+
+/* stack google apple buttons */
+.social{
+flex-direction:column;
+}
+
+.apple{
+margin-right:0;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

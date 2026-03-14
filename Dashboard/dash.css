@@ -1,0 +1,199 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Lexend', sans-serif;
+}
+
+body{
+    /* font-family: 'poppins','sans-serif'; */
+    line-height: 1.5;
+    color: #111;
+    background: #f8f9ff;
+}
+
+/*              navbar  */
+.navbar{
+    background-color:#f7eeee;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    /* margin: auto; */
+    padding: 12px 30px;
+    gap: 50px;
+
+}
+.logo{
+    font-size: 26px;
+    font-weight: bold;
+    color: #101622;
+}
+.nav-links{
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #333;
+    font-size: 17px;
+    transition: 0.3s;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+.nav-links a:hover{
+    color: #0f5af0;
+}
+#admin {
+    height: 40px;
+    width: 40px;
+    /* background: #f8f9ff; */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    /* margin-left: 600px; */
+}
+
+#adimg{
+    height: 25px;
+}
+#admi {
+    height: 40px;
+    width: 40px;
+    background: #f8f9ff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+#adimg{
+    height: 25px;
+    padding: 0px 5px;
+}
+
+.btn{
+    display: flex;
+    gap: 10px;
+    margin-left: 450px;
+}
+
+.nav-h1 h1{
+    font-size: 11px;
+    font-weight: 700;
+    text-align: right;
+    align-items: center;
+}
+.nav-h1 p{
+    font-size: 11px;
+}
+
+/*     hero    */
+
+.hero-all {
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 30px;
+}
+
+.hero-all-h1 h1{
+    font-weight: 700;
+    font-size: 35px;
+}
+.hero-all-h1 p{
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.hero-container {
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    /* background-color: blue; */
+    padding: 8px 8px;
+    gap: 20px;
+}
+
+img{
+    padding-right: 20px; 
+    align-self: center;
+}
+
+#one{
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#two{
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
